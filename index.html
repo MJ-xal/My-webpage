@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人开发者 | Developer Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- 顶部导航 -->
+<nav class="navbar">
+  <div class="nav-wrap">
+    <div class="logo">
+      <i class="fa-solid fa-code"></i> Dev Portfolio
+    </div>
+    <ul class="nav-menu">
+      <li><a href="#home" class="active">首页</a></li>
+      <li><a href="#about">关于</a></li>
+      <li><a href="#skills">技能</a></li>
+      <li><a href="#projects">项目</a></li>
+      <li><a href="#contact">联系</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- 首屏 -->
+<section id="home" class="hero section">
+  <div class="hero-content">
+    <h3>你好，我是MJ-xal</h3>
+    <h1>个人开发者</h1>
+    <p class="typing">专注前端 / 全栈 / 优质体验开发</p>
+    <a href="#projects" class="btn-glow">查看项目</a>
+  </div>
+  <div class="hero-bg-glow"></div>
+</section>
+
+<!-- 关于我 -->
+<section id="about" class="section about">
+  <div class="container">
+    <h2 class="section-title">关于我</h2>
+    <div class="about-box">
+      <div class="about-text">
+        <p>热爱编程，专注 Web 开发与用户体验，追求简洁、高效、可维护的代码。</p>
+        <p>熟悉前端构建、交互设计、接口开发，持续学习新技术，乐于创造有价值的产品。</p>
+        <div class="about-tags">
+          <span>Web Developer</span>
+          <span>Frontend</span>
+          <span>FullStack</span>
+          <span>Coder</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 技能 -->
+<section id="skills" class="section skills">
+  <div class="container">
+    <h2 class="section-title">技术栈</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fa-brands fa-html5"></i> HTML5</div>
+      <div class="skill-card"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+      <div class="skill-card"><i class="fa-brands fa-js"></i> JavaScript</div>
+      <div class="skill-card"><i class="fa-brands fa-vuejs"></i> Vue</div>
+      <div class="skill-card"><i class="fa-brands fa-react"></i> React</div>
+      <div class="skill-card"><i class="fa-brands fa-node-js"></i> Node.js</div>
+      <div class="skill-card"><i class="fa-brands fa-git"></i> Git</div>
+      <div class="skill-card"><i class="fa-solid fa-database"></i> MySQL</div>
+    </div>
+  </div>
+</section>
+
+<!-- 项目 -->
+<section id="projects" class="section projects">
+  <div class="container">
+    <h2 class="section-title">我的项目</h2>
+    <div class="projects-grid">
+      <div class="project-card" data-desc="1">
+        <h3>个人博客系统</h3>
+        <p>Vue + Node.js 全栈博客，支持评论、分类、后台管理</p>
+        <div class="tags">Vue Node.js</div>
+      </div>
+      <div class="project-card" data-desc="2">
+        <h3>电商页面</h3>
+        <p>响应式商城首页，轮播、懒加载、商品卡片交互</p>
+        <div class="tags">HTML CSS JS</div>
+      </div>
+      <div class="project-card" data-desc="3">
+        <h3>工具管理系统</h3>
+        <p>社区共享工具租借、归还、统计后台</p>
+        <div class="tags">React Express</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 浮动文字弹窗 -->
+<div id="floatingText"></div>
+
+<!-- 联系我 -->
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2 class="section-title">联系我</h2>
+    <div class="contact-links">
+      <!-- GitHub 跳转 -->
+      <a href="https://github.com/MJ-xal" target="_blank" class="contact-item">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+      <!-- 微信 点击弹窗 -->
+      <div class="contact-item" id="wechatBtn">
+        <i class="fa-brands fa-weixin"></i> 微信
+      </div>
+      <!-- 邮箱 点击弹窗 -->
+      <div class="contact-item" id="emailBtn">
+        <i class="fa-solid fa-envelope"></i> Email
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 微信二维码弹窗 -->
+<div class="modal" id="wechatModal">
+  <div class="modal-box">
+    <span class="modal-close">&times;</span>
+    <h3>微信联系我</h3>
+    <img src="images/wechat.jpg" alt="微信二维码" class="wechat-qr" loading="lazy">
+    <p>扫码添加我的微信</p>
+  </div>
+</div>
+
+<!-- 邮箱弹窗 -->
+<div class="modal" id="emailModal">
+  <div class="modal-box email-box">
+    <span class="modal-close">&times;</span>
+    <h3>发送邮件</h3>
+    <p>我的邮箱：<b>mj.klcc@qq.com</b></p>
+    <a href="mailto:your-email@example.com" class="btn-email">立即发送邮件</a>
+  </div>
+</div>
+
+<!-- 底部 -->
+<footer class="footer">
+  <p>&copy; 2026 Personal Developer | 用心写代码</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
